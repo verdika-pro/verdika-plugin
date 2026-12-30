@@ -1,0 +1,8 @@
+{
+  "name": "verdika",
+  "owner": { "name": "Verdika", "email": "hola@verdika.pro" },
+  "description": "Verdika plugins for Claude Code",
+  "plugins": [
+    { "name": "verdika", "source": "./", "description": "Checks what Claude is about to run against your fixed rules: allow, ask or block, with an audit log." }
+  ]
+}
