@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "verdika": { "type": "http", "url": "https://verdika.pro/mcp/connect", "timeout": 300000 }
+  }
+}
