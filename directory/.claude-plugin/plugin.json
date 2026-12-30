@@ -1,0 +1,19 @@
+{
+  "name": "verdika",
+  "displayName": "Verdika",
+  "version": "1.0.0",
+  "description": "Checks a costly or hard-to-undo action against its alternatives before you take it: approve, review or block, with an audit log.",
+  "author": {
+    "name": "Verdika",
+    "email": "hola@verdika.pro",
+    "url": "https://verdika.pro"
+  },
+  "homepage": "https://verdika.pro/en/",
+  "repository": "https://github.com/verdika-pro/verdika-plugin",
+  "license": "MIT",
+  "keywords": ["decisions", "approval", "audit-log", "guardrails", "agents"],
+  "documentationUrl": "https://verdika.pro/en/api.html",
+  "supportUrl": "https://verdika.pro/en/api.html",
+  "privacyPolicyUrl": "https://verdika.pro/privacidad.html?lang=en",
+  "termsOfServiceUrl": "https://verdika.pro/terminos.html?lang=en"
+}
